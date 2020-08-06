@@ -1,8 +1,7 @@
-Mesmerize Wiki
+**Mesmerize Wiki**
 
 * [主页]()
 
-------
 **面向服主**
 
 
